@@ -1,0 +1,87 @@
+# .gitignore for .NET 10 Blazor web application
+
+# Build folders
+bin/
+obj/
+out/
+publish/
+artifacts/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+*.iml
+.ReSharper*/
+_ReSharper*/
+
+# VS Code (optional workspace settings)
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/packages/
+
+# dotnet
+project.lock.json
+project.fragment.lock.json
+global.json.backup
+
+# ASP.NET / Blazor specific outputs
+wwwroot/_framework/
+wwwroot/_bin/
+wwwroot/node_modules/
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log
+
+# Logs
+*.log
+logs/
+
+# User secrets / environment
+secrets.json
+local.settings.json
+.env
+.env.*
+
+# Test results / coverage
+TestResults/
+*.trx
+*.coverage
+coverage/
+coverage*.xml
+
+# Publish / deployment artifacts
+*.Publish.xml
+*.azurePubxml
+deployment/
+deploy/
+
+# Database / caches / local artifacts
+*.db
+*.db-journal
+*.pdb
+*.cache
+*.bak
+
+# Misc
+*.vsix
+*.class
+*.classdata
+Thumbs.db
+.DS_Store
+
+# Local appsettings overrides (ignored)
+appsettings.local.json
